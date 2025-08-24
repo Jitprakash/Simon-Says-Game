@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  color: white;
+}
+.container {
+  padding: 10px;
+  border: 10px solid gray;
+  border-radius: 100%;
+  width: fit-content;
+  position: relative;
+}
+
+.panel {
+  width: 200px;
+  height: 200px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.panel:hover {
+  box-shadow: inset 0px 0px 0px 5px cyan;
+  box-sizing: border-box;
+}
+
+.top-left-panel {
+  border-top-left-radius: 100%;
+  background-color: red;
+}
+.top-right-panel {
+  border-top-right-radius: 100%;
+  background-color: yellow;
+}
+.bottom-left-panel {
+  border-bottom-left-radius: 100%;
+  background-color: green;
+}
+.bottom-right-panel {
+  border-bottom-right-radius: 100%;
+  background-color: blue;
+}
+
+.center-circle {
+  padding: 10px;
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  background-color: black;
+  position: absolute;
+  display: inline-block;
+  top: 110px;
+  left: 103px;
+}
+
+.circle {
+  width: 180px;
+  height: 180px;
+  border: 10px solid gray;
+  border-radius: 100%;
+}
+
+.active {
+  background-color: aliceblue;
+}
+
+.pressed{
+  background-color: indianred;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simon says game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1
+      style="
+        margin-bottom: 10px;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+      "
+    >
+      Level <span class="level">1</span>
+    </h1>
+    <div class="container">
+      <div class="top">
+        <div
+          onclick="panelPressed(event.target)"
+          class="top-left-panel panel"
+        ></div>
+        <div
+          onclick="panelPressed(event.target)"
+          class="top-right-panel panel"
+        ></div>
+      </div>
+      <div class="bottom">
+        <div
+          onclick="panelPressed(event.target)"
+          class="bottom-left-panel panel"
+        ></div>
+        <div
+          onclick="panelPressed(event.target)"
+          class="bottom-right-panel panel"
+        ></div>
+      </div>
+      <div class="center-circle">
+        <div class="circle"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
